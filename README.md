@@ -4,7 +4,7 @@
 brew install inkpane-app/tap/inkpane
 ```
 
-Naming the cask in full also trusts it (Homebrew 5 and later load casks only from taps you
+Naming the cask in full also trusts it (recent Homebrew loads casks only from taps you
 trust). To use the short name instead, tap and trust the tap once:
 
 ```bash
