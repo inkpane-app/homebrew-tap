@@ -1,6 +1,6 @@
 cask "inkpane" do
-  version "0.14.3"
-  sha256 "079265cfcafa1599fd8ac1a0bc37281fd6b70a3fc9d6c6a1f4bff057c5005c9c"
+  version "0.14.4"
+  sha256 "d39c6605c11a366366639cfdbe93238237ff8e024851bfaa7da89c95a0f159b7"
 
   url "https://downloads.inkpane.app/inkpane/Inkpane-#{version}.dmg"
   name "Inkpane"
